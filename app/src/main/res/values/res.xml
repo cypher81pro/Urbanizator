@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tlo">#F6CF6B</color>
+    <color name="niebo">#22304A</color>
+    <style name="Motyw" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/niebo</item>
+        <item name="android:statusBarColor">@color/niebo</item>
+        <item name="android:navigationBarColor">#22304A</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
